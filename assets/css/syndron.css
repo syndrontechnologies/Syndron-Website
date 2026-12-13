@@ -1,0 +1,491 @@
+/* ==========================================================================
+   SYNDRON Technologies - Brand & Landing Page Stylesheet
+   ========================================================================== */
+
+:root,
+[data-bs-theme="light"] {
+  --syndron-primary: #6D3BF2;
+  --syndron-primary-dark: #5426D6;
+  --syndron-primary-soft: #F3EEFF;
+  --syndron-obsidian: #0F1117;
+  --syndron-charcoal: #1B1E28;
+  --syndron-surface: #FFFFFF;
+  --syndron-surface-alt: #F6F5FA;
+  --syndron-border: #E6E4F0;
+  --syndron-text: #4A4D5A;
+  --syndron-muted: #6C7080;
+
+  --bs-primary: #6D3BF2;
+  --bs-primary-rgb: 109, 59, 242;
+  --bs-secondary: #F6F5FA;
+  --bs-secondary-rgb: 246, 245, 250;
+  --bs-light: #FAFAFC;
+  --bs-light-rgb: 250, 250, 252;
+  --bs-dark: #0F1117;
+  --bs-dark-rgb: 15, 17, 23;
+  --bs-body-bg: #FFFFFF;
+  --bs-body-color: #4A4D5A;
+  --bs-heading-color: #0F1117;
+  --bs-link-color: #6D3BF2;
+  --bs-link-hover-color: #5426D6;
+  --bs-border-color: #E6E4F0;
+  --bs-body-font-family: "Avenir Next", "Avenir", "Plus Jakarta Sans", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+[data-bs-theme="dark"] {
+  --bs-primary: #8B63FF;
+  --bs-primary-rgb: 139, 99, 255;
+  --bs-body-bg: #0F1117;
+  --bs-secondary: #171923;
+  --bs-secondary-rgb: 23, 25, 35;
+  --bs-heading-color: #F8F8FC;
+  --bs-body-color: #B8BCCB;
+  --bs-border-color: rgba(255, 255, 255, 0.1);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--bs-body-font-family);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6,
+.navbar, .btn, .form-control, .form-select {
+  font-family: var(--bs-body-font-family);
+}
+
+section[id] {
+  scroll-margin-top: 84px;
+}
+
+/* Primary gradient overrides (violet + obsidian plum, no dominant blue) */
+.btn-primary-grad {
+  background: linear-gradient(135deg, #6D3BF2 0%, #8A5CFF 50%, #5426D6 100%);
+  background-size: 200% auto;
+  color: #FFFFFF;
+  border: 0;
+  transition: all 0.3s ease;
+}
+
+.btn-primary-grad:hover,
+.btn-primary-grad:focus,
+.btn-primary-grad:active {
+  background-position: right center;
+  color: #FFFFFF !important;
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(109, 59, 242, 0.25);
+}
+
+.text-primary-grad {
+  background: linear-gradient(135deg, #6D3BF2 0%, #9870FF 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.link-primary-grad {
+  background: linear-gradient(135deg, #6D3BF2 0%, #8A5CFF 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Sticky Navbar */
+.syndron-header {
+  background-color: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(15, 17, 23, 0.08);
+  transition: box-shadow 0.25s ease, background-color 0.25s ease;
+}
+
+[data-bs-theme="dark"] .syndron-header {
+  background-color: rgba(15, 17, 23, 0.92);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.syndron-header.is-scrolled {
+  box-shadow: 0 8px 30px rgba(15, 17, 23, 0.06);
+}
+
+.syndron-header .navbar {
+  padding-top: 0.55rem;
+  padding-bottom: 0.55rem;
+}
+
+.syndron-logo-wrap {
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+}
+
+.syndron-logo-img {
+  height: 46px;
+  width: auto;
+  max-width: 240px;
+  object-fit: contain;
+  display: block;
+}
+
+@media (max-width: 575.98px) {
+  .syndron-logo-img {
+    height: 36px;
+    max-width: 185px;
+  }
+}
+
+[data-bs-theme="dark"] .syndron-logo-wrap {
+  background: #FFFFFF;
+  padding: 5px 12px;
+  border-radius: 8px;
+}
+
+.syndron-nav {
+  gap: 0.35rem;
+}
+
+.syndron-nav .nav-link {
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: var(--bs-heading-color);
+  padding: 0.45rem 0.95rem !important;
+  background-color: transparent !important;
+  border-radius: 0.5rem;
+  transition: color 0.2s ease;
+}
+
+.syndron-nav .nav-link:hover,
+.syndron-nav .nav-link.active {
+  color: var(--bs-primary) !important;
+  background-color: transparent !important;
+  font-weight: 600;
+}
+
+/* Hero Section */
+.syndron-hero {
+  position: relative;
+  padding-top: 7.5rem;
+  padding-bottom: 4.5rem;
+  background: radial-gradient(circle at 85% 15%, rgba(109, 59, 242, 0.09) 0%, rgba(255, 255, 255, 0) 48%),
+              linear-gradient(180deg, #FFFFFF 0%, #F9F8FC 100%);
+  overflow: hidden;
+}
+
+[data-bs-theme="dark"] .syndron-hero {
+  background: radial-gradient(circle at 85% 15%, rgba(139, 99, 255, 0.14) 0%, rgba(15, 17, 23, 0) 48%),
+              #0F1117;
+}
+
+.syndron-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  background-color: var(--syndron-primary-soft);
+  color: var(--syndron-primary-dark);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+[data-bs-theme="dark"] .syndron-eyebrow {
+  background-color: rgba(139, 99, 255, 0.16);
+  color: #C7B3FF;
+}
+
+.syndron-hero-visual {
+  border: 1px solid var(--bs-border-color);
+  border-radius: 1.25rem;
+  background: var(--bs-body-bg);
+  box-shadow: 0 24px 60px rgba(15, 17, 23, 0.08);
+  overflow: hidden;
+}
+
+.syndron-pillar-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.45rem 0.85rem;
+  border-radius: 0.6rem;
+  background-color: var(--bs-body-bg);
+  border: 1px solid var(--bs-border-color);
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--bs-heading-color);
+}
+
+/* Service Cards */
+.syndron-service-card {
+  background: var(--bs-body-bg);
+  border: 1px solid var(--bs-border-color);
+  border-radius: 1.15rem;
+  padding: 2rem;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+}
+
+.syndron-service-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(109, 59, 242, 0.35);
+  box-shadow: 0 20px 45px rgba(15, 17, 23, 0.07);
+}
+
+.syndron-service-num {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--bs-primary);
+}
+
+.syndron-service-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 0.9rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--syndron-primary-soft);
+  color: var(--bs-primary);
+  font-size: 1.45rem;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+[data-bs-theme="dark"] .syndron-service-icon {
+  background-color: rgba(139, 99, 255, 0.16);
+}
+
+.syndron-service-card:hover .syndron-service-icon {
+  background-color: var(--bs-primary);
+  color: #FFFFFF;
+}
+
+.syndron-service-list {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 1.5rem;
+}
+
+.syndron-service-list li {
+  position: relative;
+  padding-left: 1.25rem;
+  font-size: 0.9rem;
+  color: var(--bs-body-color);
+  margin-bottom: 0.42rem;
+}
+
+.syndron-service-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--bs-primary);
+}
+
+/* Why Choose SYNDRON */
+.syndron-why-card {
+  background: var(--bs-body-bg);
+  border: 1px solid var(--bs-border-color);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  height: 100%;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.syndron-why-card:hover {
+  border-color: rgba(109, 59, 242, 0.35);
+  box-shadow: 0 12px 30px rgba(15, 17, 23, 0.05);
+}
+
+.syndron-why-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 0.7rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--syndron-primary-soft);
+  color: var(--bs-primary);
+  font-size: 1.15rem;
+  margin-bottom: 1rem;
+}
+
+[data-bs-theme="dark"] .syndron-why-icon {
+  background-color: rgba(139, 99, 255, 0.16);
+}
+
+/* Approach Steps */
+.syndron-step-card {
+  background: var(--bs-body-bg);
+  border: 1px solid var(--bs-border-color);
+  border-radius: 1rem;
+  padding: 1.75rem;
+  height: 100%;
+  position: relative;
+}
+
+.syndron-step-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--syndron-obsidian);
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+[data-bs-theme="dark"] .syndron-step-badge {
+  background: var(--bs-primary);
+}
+
+/* Coming Soon Section */
+.syndron-coming-soon {
+  background: linear-gradient(135deg, #0F1117 0%, #191627 60%, #241942 100%);
+  color: #FFFFFF;
+  position: relative;
+  overflow: hidden;
+  padding-top: 4.5rem !important;
+  padding-bottom: 4.5rem !important;
+}
+
+/* Compact Service Box */
+.syndron-service-card-compact {
+  background: var(--bs-body-bg);
+  border: 1px solid var(--bs-border-color);
+  border-radius: 1rem;
+  padding: 1.35rem;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.syndron-service-card-compact:hover {
+  transform: translateY(-4px);
+  border-color: rgba(109, 59, 242, 0.35);
+  box-shadow: 0 16px 36px rgba(15, 17, 23, 0.06);
+}
+
+.syndron-service-card-compact .syndron-service-icon {
+  width: 42px;
+  height: 42px;
+  font-size: 1.15rem;
+  border-radius: 0.75rem;
+}
+
+.syndron-service-card-compact:hover .syndron-service-icon {
+  background-color: var(--bs-primary);
+  color: #FFFFFF;
+}
+
+.syndron-pulse-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #A78BFA;
+  display: inline-block;
+  position: relative;
+}
+
+.syndron-pulse-dot::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 2px solid rgba(167, 139, 250, 0.65);
+  animation: syndronPulse 2s infinite ease-out;
+}
+
+@keyframes syndronPulse {
+  0% {
+    transform: scale(0.8);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scale(2);
+    opacity: 0;
+  }
+}
+
+.syndron-launch-meter {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 1rem;
+  padding: 1.5rem;
+}
+
+.syndron-progress-track {
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  overflow: hidden;
+}
+
+.syndron-progress-bar {
+  width: 72%;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #6D3BF2 0%, #B794FF 100%);
+  animation: syndronShimmer 3s infinite ease-in-out;
+}
+
+@keyframes syndronShimmer {
+  0%, 100% { opacity: 0.85; }
+  50% { opacity: 1; }
+}
+
+/* Contact Form & Honeypot */
+.syndron-hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.syndron-contact-card {
+  background: var(--bs-body-bg);
+  border: 1px solid var(--bs-border-color);
+  border-radius: 1.25rem;
+  box-shadow: 0 20px 50px rgba(15, 17, 23, 0.06);
+}
+
+/* Footer */
+.syndron-footer {
+  background-color: #0F1117;
+  color: #B8BCCB;
+}
+
+.syndron-footer-logo {
+  background: #FFFFFF;
+  padding: 6px 14px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.syndron-footer .nav-link {
+  color: #B8BCCB;
+  padding-left: 0;
+}
+
+.syndron-footer .nav-link:hover {
+  color: #FFFFFF;
+}

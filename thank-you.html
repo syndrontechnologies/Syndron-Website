@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<title>Thank You | SYNDRON Technologies</title>
+	<meta name="robots" content="noindex, nofollow">
+
+	<!-- Favicon -->
+	<link rel="icon" type="image/png" href="assets/logo/syndron-logo.png">
+	<link rel="apple-touch-icon" href="assets/logo/syndron-logo.png">
+	<link rel="shortcut icon" href="assets/images/favicon.ico">
+
+	<!-- Typography -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+
+	<!-- CSS -->
+	<link rel="stylesheet" type="text/css" href="assets/vendor/bootstrap-icons/bootstrap-icons.css">
+	<link rel="stylesheet" type="text/css" href="assets/css/style.css">
+	<link rel="stylesheet" type="text/css" href="assets/css/syndron.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+	<!-- Header -->
+	<header class="syndron-header sticky-top">
+		<nav class="navbar navbar-expand-xl" aria-label="Primary Navigation">
+			<div class="container">
+				<a class="navbar-brand me-0 syndron-logo-wrap" href="index.html" aria-label="SYNDRON Technologies Home">
+					<img class="syndron-logo-img" src="assets/logo/syndron-logo.png" alt="SYNDRON Technologies Logo">
+				</a>
+				<div class="d-flex align-items-center gap-2">
+					<a href="index.html#services" class="btn btn-sm btn-outline-dark px-3 py-2 mb-0 d-none d-sm-inline-block">Our Services</a>
+					<a href="index.html" class="btn btn-sm btn-primary-grad px-3 py-2 mb-0">
+						Back to Home <i class="bi bi-arrow-right ms-1"></i>
+					</a>
+				</div>
+			</div>
+		</nav>
+	</header>
+
+	<!-- Thank You Main Content -->
+	<main class="flex-grow-1 d-flex align-items-center py-6 bg-secondary">
+		<div class="container">
+			<div class="row justify-content-center">
+				<div class="col-lg-8 col-xl-7">
+					<div class="syndron-contact-card p-4 p-md-5 text-center">
+						<div class="syndron-service-icon mx-auto mb-4" style="width: 64px; height: 64px; font-size: 1.9rem;">
+							<i class="bi bi-check2-circle"></i>
+						</div>
+
+						<span class="text-uppercase fw-bold small text-primary d-block mb-2">Submission Confirmed</span>
+						<h1 class="display-6 fw-bold mb-3" id="thankYouHeading">Thank You for Reaching Out!</h1>
+						<p class="lead text-body mb-4" id="thankYouMessage">
+							We have received your inquiry and sent a confirmation email to your inbox. Our team at SYNDRON Technologies will review your details and connect with you shortly.
+						</p>
+
+						<div class="row g-3 text-start mb-4">
+							<div class="col-md-4">
+								<div class="p-3 rounded-3 bg-secondary h-100">
+									<div class="fw-bold small text-primary mb-1">01. Review</div>
+									<p class="small mb-0">Our specialists review your project goals and requirements.</p>
+								</div>
+							</div>
+							<div class="col-md-4">
+								<div class="p-3 rounded-3 bg-secondary h-100">
+									<div class="fw-bold small text-primary mb-1">02. Connect</div>
+									<p class="small mb-0">We reach out via email or phone to schedule a discovery call.</p>
+								</div>
+							</div>
+							<div class="col-md-4">
+								<div class="p-3 rounded-3 bg-secondary h-100">
+									<div class="fw-bold small text-primary mb-1">03. Roadmap</div>
+									<p class="small mb-0">You receive a practical technical plan tailored to your business.</p>
+								</div>
+							</div>
+						</div>
+
+						<div class="d-flex flex-wrap justify-content-center gap-3 mb-4">
+							<a href="index.html" class="btn btn-primary-grad px-4">
+								<i class="bi bi-house-door me-1"></i> Return to Website
+							</a>
+							<a href="index.html#services" class="btn btn-outline-dark px-4">
+								Explore Our Services
+							</a>
+						</div>
+
+						<hr class="my-4">
+
+						<p class="small text-muted mb-2">Need immediate assistance? Reach us directly:</p>
+						<div class="d-flex flex-wrap justify-content-center gap-4 small">
+							<a href="mailto:syndron.technologies@gmail.com" class="text-body text-decoration-none fw-medium">
+								<i class="bi bi-envelope text-primary me-1"></i> syndron.technologies@gmail.com
+							</a>
+							<a href="tel:+918928678948" class="text-body text-decoration-none fw-medium">
+								<i class="bi bi-telephone text-primary me-1"></i> +91 89286 78948
+							</a>
+							<a href="tel:+919324242955" class="text-body text-decoration-none fw-medium">
+								<i class="bi bi-telephone text-primary me-1"></i> +91 93242 42955
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</main>
+
+	<!-- Footer -->
+	<footer class="syndron-footer py-4">
+		<div class="container">
+			<div class="d-md-flex justify-content-between align-items-center text-center text-md-start small">
+				<div class="mb-2 mb-md-0">
+					&copy; 2026 SYNDRON Technologies. All Rights Reserved.
+				</div>
+				<div>
+					<a href="https://syndron.in" class="text-white text-decoration-none">https://syndron.in</a>
+				</div>
+			</div>
+		</div>
+	</footer>
+
+	<script>
+		(function () {
+			const params = new URLSearchParams(window.location.search);
+			if (params.get("type") === "subscribe") {
+				document.getElementById("thankYouHeading").textContent = "You're on the Early Access List!";
+				document.getElementById("thankYouMessage").textContent =
+					"Thank you for subscribing to updates from SYNDRON Technologies. A confirmation email has been sent to your inbox, and we will notify you as soon as our upcoming innovations launch.";
+			}
+		})();
+	</script>
+	<script src="assets/vendor/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
